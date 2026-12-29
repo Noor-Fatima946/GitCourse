@@ -1,2 +1,1 @@
-# GitCourse
-Practice with Git/Github
+"Hello World" 
